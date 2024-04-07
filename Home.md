@@ -2,7 +2,7 @@
 
 ## [Notebook](https://github.com/Dani32002/ISIS3301-proyecto1-grupo2/blob/main/Proyecto1Etapa1.ipynb)
 
-## Video
+## [Video](https://www.youtube.com/watch?v=1fUlVKKObCk)
 
 ## [Datos Procesados](https://github.com/Dani32002/ISIS3301-proyecto1-grupo2/blob/main/datos_entregados_procesados.zip)
 
